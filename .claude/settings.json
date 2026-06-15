@@ -15,7 +15,11 @@
       "Bash(echo \"cat png status: $\\(curl -s -o /dev/null -w '%{http_code} %{size_download}b' http://localhost:8765/assets/deco-cat.png\\)\")",
       "Bash(curl -s -o /dev/null -w '%{http_code} %{size_download}b' http://localhost:8765/assets/deco-heart.png)",
       "Bash(echo \"heart png status: $\\(curl -s -o /dev/null -w '%{http_code} %{size_download}b' http://localhost:8765/assets/deco-heart.png\\)\")",
-      "Bash(sips -c 220 200 --cropOffset 360 200 /tmp/g-dbg.png --out /tmp/g-gbox.png)"
+      "Bash(sips -c 220 200 --cropOffset 360 200 /tmp/g-dbg.png --out /tmp/g-gbox.png)",
+      "Bash(git -C /Users/manishbeniwal/Desktop/weddddingsite status)",
+      "Bash(git -C /Users/manishbeniwal/Desktop/weddddingsite/sitewedding status)",
+      "Bash(git -C sitewedding remote -v)",
+      "Bash(xargs du -h)"
     ]
   }
 }

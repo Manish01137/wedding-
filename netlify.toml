@@ -1,0 +1,3 @@
+# Static wedding site — no build step; files live in the sitewedding/ folder.
+[build]
+  publish = "sitewedding"

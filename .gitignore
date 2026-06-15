@@ -1,0 +1,7 @@
+# Reference / source photos — NOT needed by the deployed site
+# (the site only loads images from sitewedding/assets/). ~193 MB.
+sitewedding/photos/
+
+# macOS cruft
+.DS_Store
+**/.DS_Store
