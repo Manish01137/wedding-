@@ -315,17 +315,11 @@ img { display: block; max-width: 100%; }
 .love__feet { width: 56px; right: 18px; top: 230px; }
 
 /* calendar */
+/* full-red calendar: maroon section shows through, light grid + light text */
 .cal {
   margin: 26px 0 10px;
-  border: 1.5px solid rgba(158,27,27,0.55);
+  border: 1px solid rgba(246,230,232,0.4);
   position: relative;
-  background-color: var(--lilac);
-  background-image: var(--frost-veil), var(--frost);
-  background-size: cover, cover;
-  background-position: center, center;
-  background-repeat: no-repeat, no-repeat;
-  border-radius: 4px;
-  overflow: hidden;
 }
 .cal__head, .cal__row { display: grid; grid-template-columns: 0.7fr 1fr 1fr 1fr; }
 .cal__head span {
@@ -334,9 +328,9 @@ img { display: block; max-width: 100%; }
   font-family: var(--display);
   font-weight: 600;
   font-size: 1.05rem;
-  color: var(--red);
-  border-right: 1px solid rgba(158,27,27,0.28);
-  border-bottom: 1px solid rgba(158,27,27,0.28);
+  color: var(--on-red);
+  border-right: 1px solid rgba(246,230,232,0.35);
+  border-bottom: 1px solid rgba(246,230,232,0.35);
 }
 .cal__head span:first-child { font-size: 0.9rem; }
 .cal__row { min-height: 120px; }
@@ -345,11 +339,11 @@ img { display: block; max-width: 100%; }
   position: relative;
   font-family: var(--display);
   font-size: 4rem;
-  color: #c2a3d0;
-  border-right: 1px solid rgba(158,27,27,0.28);
+  color: #ecd3e6;
+  border-right: 1px solid rgba(246,230,232,0.35);
 }
 .cal__num:first-child { grid-column: 2; }
-.cal__num--mark { color: #d98aab; }
+.cal__num--mark { color: #f2c6dd; }
 .cal__check {
   position: absolute;
   font-size: 5rem;
