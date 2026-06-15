@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(sips -s format jpeg -Z 1100 photos/21.png --out assets/bg-frost.jpg)",
+      "Bash(sips -g pixelWidth -g pixelHeight assets/bg-frost.jpg)",
+      "Bash(awk '/pixel/{print}')",
+      "Bash(sips -c 760 390 --cropOffset 4950 0 /tmp/new-full.png --out /tmp/curtain-close.png)",
+      "Bash(sips -c 980 390 --cropOffset 0 0 /tmp/new-full.png --out /tmp/cover-close.png)",
+      "Bash(pkill -f \"http.server 8765\")",
+      "Bash(curl -s -m 15 \"https://fonts.cdnfonts.com/css/glacial-indifference\" -H \"User-Agent: Mozilla/5.0\")",
+      "Bash(sips -c 430 390 --cropOffset 360 0 /tmp/d-full.png --out /tmp/d-cov-low.png)",
+      "Bash(sips -c 300 420 --cropOffset 1200 360 /tmp/e-cover.png --out /tmp/e-names.png)",
+      "Bash(sips -c 360 360 --cropOffset 820 400 /tmp/e-cover.png --out /tmp/e-gletter.png)",
+      "Bash(curl -s -o /dev/null -w '%{http_code} %{size_download}b' http://localhost:8765/assets/deco-cat.png)",
+      "Bash(echo \"cat png status: $\\(curl -s -o /dev/null -w '%{http_code} %{size_download}b' http://localhost:8765/assets/deco-cat.png\\)\")",
+      "Bash(curl -s -o /dev/null -w '%{http_code} %{size_download}b' http://localhost:8765/assets/deco-heart.png)",
+      "Bash(echo \"heart png status: $\\(curl -s -o /dev/null -w '%{http_code} %{size_download}b' http://localhost:8765/assets/deco-heart.png\\)\")",
+      "Bash(sips -c 220 200 --cropOffset 360 200 /tmp/g-dbg.png --out /tmp/g-gbox.png)"
+    ]
+  }
+}
