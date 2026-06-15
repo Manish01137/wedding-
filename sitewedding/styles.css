@@ -3,6 +3,22 @@
 /*  Mobile-first, single scrollable page                          */
 /* ============================================================= */
 
+/* Self-hosted body font (Glacial Indifference) — no CDN dependency */
+@font-face {
+  font-family: "Glacial Indifference";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("./assets/fonts/GlacialIndifference-Regular.woff") format("woff");
+}
+@font-face {
+  font-family: "Glacial Indifference";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("./assets/fonts/GlacialIndifference-Bold.woff") format("woff");
+}
+
 :root {
   /* Reds */
   --maroon-bg: #7c1414;      /* dark section background */
@@ -28,6 +44,10 @@
 
   /* Frosted-lilac glass texture (from original design page 21.png) */
   --frost: url("./assets/bg-frost.jpg");
+  /* lilac veil painted over the texture so every light panel reads as a
+     uniform frosted lilac (flattens the white/purple variation in 21.png) */
+  --frost-veil: linear-gradient(rgba(222,208,237,0.62), rgba(222,208,237,0.62));
+  --lilac: #e7dcf2;
 }
 
 * { box-sizing: border-box; }
@@ -90,18 +110,11 @@ img { display: block; max-width: 100%; }
 
 /* Light vs red sections */
 .sec--light, .sec--cover {
-  background-color: var(--pink-bg);
-  background-image: var(--frost);
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-}
-.sec--cover {
-  background-image:
-    radial-gradient(120% 70% at 50% 24%, rgba(255,255,255,0.30), rgba(255,255,255,0) 72%),
-    var(--frost);
+  background-color: var(--lilac);
+  background-image: var(--frost-veil), var(--frost);
   background-size: cover, cover;
   background-position: center, center;
+  background-repeat: no-repeat, no-repeat;
 }
 .sec--red { background: var(--maroon-bg); color: var(--on-red); }
 .sec--rsvp { background: var(--paper); }
@@ -306,7 +319,11 @@ img { display: block; max-width: 100%; }
   margin: 26px 0 10px;
   border: 1.5px solid rgba(158,27,27,0.55);
   position: relative;
-  background: var(--pink-bg) var(--frost) center/cover no-repeat;
+  background-color: var(--lilac);
+  background-image: var(--frost-veil), var(--frost);
+  background-size: cover, cover;
+  background-position: center, center;
+  background-repeat: no-repeat, no-repeat;
   border-radius: 4px;
   overflow: hidden;
 }
@@ -415,13 +432,26 @@ img { display: block; max-width: 100%; }
 .sec--accom .accom__title { text-align: center; font-size: clamp(1.5rem, 7.4vw, 1.95rem); letter-spacing: 0.06em; margin-top: 18px; font-weight: 600; }
 .divider--light { filter: brightness(2.2) saturate(0.4); opacity: 0.7; }
 
+/* hand-drawn-style gift frame: a real border box (always wraps the content,
+   so it can never overflow) with the bow sitting on the top edge */
 .gift {
   position: relative;
-  margin-top: 34px;
-  padding: 78px 36px 40px;
-  border: none;
-  background: url("./assets/deco-gift-frame.png") no-repeat center / 100% 100%;
+  margin-top: 44px;
+  padding: 46px 28px 30px;
+  border: 2px solid rgba(244,228,231,0.5);
+  border-radius: 16px;
+  box-shadow: inset 0 0 0 4px rgba(244,228,231,0.14);
 }
+.gift__bow {
+  position: absolute;
+  top: -26px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 122px;
+  pointer-events: none;
+  z-index: 2;
+}
+.gift__bow img { display: block; width: 100%; filter: brightness(1.7) saturate(0.6); }
 .gift__content { position: relative; z-index: 1; }
 .gift__title { text-align: center; font-size: 1.7rem; letter-spacing: 0.06em; margin: 0 0 6px; font-weight: 600; }
 .gift__links { text-align: center; margin-top: 18px; }
@@ -513,7 +543,11 @@ img { display: block; max-width: 100%; }
 }
 .closing__panel {
   position: relative;
-  background: var(--pink-bg-2) var(--frost) center/cover no-repeat;
+  background-color: var(--lilac);
+  background-image: var(--frost-veil), var(--frost);
+  background-size: cover, cover;
+  background-position: center, center;
+  background-repeat: no-repeat, no-repeat;
   padding: 30px 26px 40px;
   text-align: center;
   overflow: hidden;

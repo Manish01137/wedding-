@@ -28,7 +28,8 @@
       "Bash(sips -g pixelWidth -g pixelHeight /tmp/frost-test.jpg)",
       "Bash(sips -s format jpeg -s formatOptions 60 /tmp/frost-test.jpg --out assets/bg-frost.jpg)",
       "Bash(sips -c 700 390 --cropOffset 3350 0 /tmp/k-full.png --out /tmp/k-gift2.png)",
-      "Bash(sips -c 520 390 --cropOffset 5050 0 /tmp/k-full.png --out /tmp/k-kisszoom.png)"
+      "Bash(sips -c 520 390 --cropOffset 5050 0 /tmp/k-full.png --out /tmp/k-kisszoom.png)",
+      "Bash(git fetch *)"
     ]
   }
 }
