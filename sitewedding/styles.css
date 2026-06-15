@@ -425,20 +425,21 @@ img { display: block; max-width: 100%; }
 .gift__content { position: relative; z-index: 1; }
 .gift__title { text-align: center; font-size: 1.7rem; letter-spacing: 0.06em; margin: 0 0 6px; font-weight: 600; }
 .gift__links { text-align: center; margin-top: 18px; }
-.gift__pay { text-align: center; margin-top: 20px; }
-.gift__qr {
-  width: 190px;
-  max-width: 64%;
-  margin: 0 auto 12px;
-  background: #fff;
-  padding: 8px;
-  border-radius: 12px;
-  box-shadow: 0 8px 22px rgba(0,0,0,0.3);
-}
-.gift__pay-text {
-  font-size: 0.82rem;
+.gift__pay { text-align: center; margin-top: 24px; }
+.gift__upi-label {
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
   color: var(--on-red-soft);
   margin: 0 0 4px;
+}
+.gift__upi-id {
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: 1.15rem;
+  color: var(--on-red);
+  margin: 0 0 14px;
+  word-break: break-all;
 }
 .upi-link {
   font-family: var(--display);
@@ -485,21 +486,19 @@ img { display: block; max-width: 100%; }
   width: 84%;
   margin: 8px auto 0;
 }
-.celebrate-photo__curtain {
+/* photo + curtain are both 600x849 — overlay them 1:1 */
+.celebrate-photo__img {
   display: block;
   width: 100%;
-  position: relative;
+  filter: grayscale(1) contrast(1.05);
+}
+.celebrate-photo__curtain {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
   z-index: 2;
   pointer-events: none;
-}
-.celebrate-photo__img {
-  position: absolute;
-  z-index: 1;
-  top: 25%;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 60%;
-  filter: grayscale(1) contrast(1.05);
 }
 
 /* ============================================================= */

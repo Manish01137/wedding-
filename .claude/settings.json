@@ -19,7 +19,16 @@
       "Bash(git -C /Users/manishbeniwal/Desktop/weddddingsite status)",
       "Bash(git -C /Users/manishbeniwal/Desktop/weddddingsite/sitewedding status)",
       "Bash(git -C sitewedding remote -v)",
-      "Bash(xargs du -h)"
+      "Bash(xargs du -h)",
+      "Bash(xargs du -ch)",
+      "Bash(git ls-tree *)",
+      "Bash(echo \"files: $\\(git ls-tree -r --name-only HEAD)",
+      "Bash(sips -c 2600 2600 --cropOffset 3900 2100 photos/21.png --out /tmp/frost-test.jpg)",
+      "Bash(sips -Z 760 /tmp/frost-test.jpg)",
+      "Bash(sips -g pixelWidth -g pixelHeight /tmp/frost-test.jpg)",
+      "Bash(sips -s format jpeg -s formatOptions 60 /tmp/frost-test.jpg --out assets/bg-frost.jpg)",
+      "Bash(sips -c 700 390 --cropOffset 3350 0 /tmp/k-full.png --out /tmp/k-gift2.png)",
+      "Bash(sips -c 520 390 --cropOffset 5050 0 /tmp/k-full.png --out /tmp/k-kisszoom.png)"
     ]
   }
 }
